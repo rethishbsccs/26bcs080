@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [e430999] - 2026-12-31 15:50:00 IST
+
+- **Progression**: `1e574a8` --> `eee7903` --> `e430999`
+- **Old Commit Hash**: `1e574a8`
+- **New Commit Hash**: `e430999`
+- **Timestamp (IST)**: `2026-12-31 15:50:00 IST`
+- **Commit Message**: `navigation`
+
+### Progression Summary
+Added `Source-Code/lib/routes/app_routes.dart` with named routes connecting Home, Login, Register, Dashboard, and Settings.
+Added `Source-Code/lib/screens/settings_screen.dart` with preference toggles and a logout action returning to Home.
+Updated `Source-Code/lib/app.dart` to use `AppRoutes.home` and `AppRoutes.buildRoutes()`.
+
+### Keylogger Report
+The staged changes match the user's request to create navigation between Home, Login, Register, Dashboard, and Settings screens.
+Committed as `e430999` with commit message `navigation`.
+The latest log file in `setup/keylogger/Windows/logs/` is `2026-12-31__15-00-09.log`.
+
+---
+
 ## [1e574a8] - 2026-12-31 15:41:20 IST
 
 - **Progression**: `458a882` --> `86370c9` --> `1e574a8`
