@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [7f172fb] - 2026-12-31 15:31:30 IST
+
+- **Progression**: `cd951f0` --> `4caaa42` --> `7f172fb`
+- **Old Commit Hash**: `cd951f0`
+- **New Commit Hash**: `7f172fb`
+- **Timestamp (IST)**: `2026-12-31 15:31:30 IST`
+- **Commit Message**: `Welcome Screen`
+
+### Progression Summary
+Added `Source-Code/lib/screens/welcome_screen.dart` with the AutoGarage Manager logo badge and tagline.
+Included a compact feature highlight card covering Vehicles, Service, and Insights.
+Added full-width Login (`FilledButton`) and Register (`OutlinedButton`) buttons wired to optional callbacks.
+
+### Keylogger Report
+The staged change matches the user's request to create a Welcome Screen with AutoGarage Manager branding and Login/Register buttons.
+Committed as `7f172fb` with commit message `Welcome Screen`.
+The latest log file in `setup/keylogger/Windows/logs/` is `2026-12-31__15-00-09.log`.
+
+---
+
 ## [cd951f0] - 2026-12-31 15:18:00 IST
 
 - **Progression**: `ac3b80d` --> `ab5bd17` --> `cd951f0`
